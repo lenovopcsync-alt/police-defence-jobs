@@ -1,9 +1,31 @@
 {
   "source": "FreeJobAlert Police/Defence Jobs",
   "url": "https://www.freejobalert.com/police-defence-jobs/",
-  "scraped_at": "2026-12-17T03:21:57.606457Z",
+  "scraped_at": "2026-12-18T02:31:13.062703Z",
   "count": 73,
   "jobs": [
+    {
+      "title": "Junior Research Fellow     – 1 Posts",
+      "organization": "DEBEL",
+      "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
+      "advt_no": "DEBEL/HRD/2/JRF-2/2026",
+      "last_date": "07-01-2027",
+      "post_date": "17/12/2026",
+      "link": "https://www.freejobalert.com/articles/debel-junior-research-fellow-jrf-recruitment-2026-3091672",
+      "type": "State",
+      "scraped_at": "2026-12-18T02:31:13.054248Z"
+    },
+    {
+      "title": "10+2 B.Tech Cadet Entry     – 60 Posts",
+      "organization": "Indian Navy",
+      "qualification": "12TH",
+      "advt_no": "–",
+      "last_date": "11-01-2027",
+      "post_date": "17/12/2026",
+      "link": "https://www.freejobalert.com/articles/indian-navy-10-2-b-tech-cadet-entry-recruitment-2026-27-3090171",
+      "type": "Central",
+      "scraped_at": "2026-12-18T02:31:13.054365Z"
+    },
     {
       "title": "Pharmacist, Medical Officers and More     – 4 Posts",
       "organization": "ECHS",
@@ -13,7 +35,7 @@
       "post_date": "16/12/2026",
       "link": "https://www.freejobalert.com/articles/echs-recruitment-2026-pharmacist-medical-officers-3091168",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.597609Z"
+      "scraped_at": "2026-12-18T02:31:13.054484Z"
     },
     {
       "title": "Engine Driver, MTS and More     – 5 Posts",
@@ -24,7 +46,7 @@
       "post_date": "15/12/2026",
       "link": "https://www.freejobalert.com/articles/icg-recruitment-2026-engine-driver-mts-store-keeper-3080591",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.597734Z"
+      "scraped_at": "2026-12-18T02:31:13.054616Z"
     },
     {
       "title": "School Bus Driver     – 1 Posts",
@@ -35,7 +57,7 @@
       "post_date": "15/12/2026",
       "link": "https://www.freejobalert.com/articles/aps-belagavi-school-bus-driver-recruitment-2026-3090497",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.597850Z"
+      "scraped_at": "2026-12-18T02:31:13.054734Z"
     },
     {
       "title": "Sub Inspector (GD)     – 1167 Posts",
@@ -46,7 +68,7 @@
       "post_date": "15/12/2026",
       "link": "https://www.freejobalert.com/articles/bsf-recruitment-2026-sub-inspector-gd-3080239",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.597990Z"
+      "scraped_at": "2026-12-18T02:31:13.054836Z"
     },
     {
       "title": "TGT (English)     – 1 Posts",
@@ -57,7 +79,7 @@
       "post_date": "15/12/2026",
       "link": "https://www.freejobalert.com/articles/aps-gwalior-tgt-english-recruitment-2026-3090491",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.598106Z"
+      "scraped_at": "2026-12-18T02:31:13.054937Z"
     },
     {
       "title": "Craft & Workshop Instructor, LDC     – 2 Posts",
@@ -68,7 +90,7 @@
       "post_date": "14/12/2026",
       "link": "https://www.freejobalert.com/articles/sainik-school-korukonda-recruitment-2026-apply-offline-for-2-ldc-craft-workshop-instructor-posts-3090287",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.598227Z"
+      "scraped_at": "2026-12-18T02:31:13.055050Z"
     },
     {
       "title": "LDC, Supervisor Adm and More     – 4 Posts",
@@ -79,7 +101,7 @@
       "post_date": "14/12/2026",
       "link": "https://www.freejobalert.com/articles/aps-sukna-recruitment-2026-ldc-supervisor-adm-3090269",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.598335Z"
+      "scraped_at": "2026-12-18T02:31:13.055154Z"
     },
     {
       "title": "Junior Officer     – 43 Posts",
@@ -90,7 +112,7 @@
       "post_date": "14/12/2026",
       "link": "https://www.freejobalert.com/articles/sainik-bank-satara-junior-officer-recruitment-2026-3090261",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.598442Z"
+      "scraped_at": "2026-12-18T02:31:13.055255Z"
     },
     {
       "title": "Junior Research Fellow     – 2 Posts",
@@ -101,7 +123,7 @@
       "post_date": "14/12/2026",
       "link": "https://www.freejobalert.com/articles/drdo-issa-junior-research-fellow-recruitment-2026-apply-online-3090201",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.598533Z"
+      "scraped_at": "2026-12-18T02:31:13.055341Z"
     },
     {
       "title": "Clerk, DEO and More     – 25 Posts",
@@ -112,29 +134,7 @@
       "post_date": "14/12/2026",
       "link": "https://www.freejobalert.com/articles/echs-recruitment-2026-clerk-deo-peon-3090177",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.598636Z"
-    },
-    {
-      "title": "10+2 B.Tech Cadet Entry     – 60 Posts",
-      "organization": "Indian Navy",
-      "qualification": "12TH",
-      "advt_no": "–",
-      "last_date": "11-01-2027",
-      "post_date": "14/12/2026",
-      "link": "https://www.freejobalert.com/articles/indian-navy-10-2-b-tech-cadet-entry-recruitment-2026-27-3090171",
-      "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.598732Z"
-    },
-    {
-      "title": "Paid Intern     – 14 Posts",
-      "organization": "DRDO SAG",
-      "qualification": "B.Tech/B.E, CS, M.Sc, M.E/M.Tech",
-      "advt_no": "SAG/HR/4205/Paid_Internship/2026/02",
-      "last_date": "17-12-2026",
-      "post_date": "14/12/2026",
-      "link": "https://www.freejobalert.com/articles/drdo-sag-paid-intern-recruitment-2026-3088882",
-      "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.598821Z"
+      "scraped_at": "2026-12-18T02:31:13.055442Z"
     },
     {
       "title": "TGT Hindi     – 1 Posts",
@@ -145,7 +145,7 @@
       "post_date": "12/12/2026",
       "link": "https://www.freejobalert.com/articles/sainik-school-tilaiya-tgt-hindi-recruitment-2026-3090038",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.598940Z"
+      "scraped_at": "2026-12-18T02:31:13.055543Z"
     },
     {
       "title": "Consultant (Admin)     – 1 Posts",
@@ -156,7 +156,7 @@
       "post_date": "12/12/2026",
       "link": "https://www.freejobalert.com/articles/drdo-dis-consultant-admin-recruitment-2026-3089999",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.599034Z"
+      "scraped_at": "2026-12-18T02:31:13.055647Z"
     },
     {
       "title": "Consultant     – 1 Posts",
@@ -167,7 +167,7 @@
       "post_date": "11/12/2026",
       "link": "https://www.freejobalert.com/articles/drdo-consultant-recruitment-2026-3089710",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.599121Z"
+      "scraped_at": "2026-12-18T02:31:13.055735Z"
     },
     {
       "title": "Graduate Apprentices, Optional Trade Apprentices     – 2 Posts",
@@ -178,7 +178,7 @@
       "post_date": "11/12/2026",
       "link": "https://www.freejobalert.com/articles/bel-recruitment-2026-graduate-apprentices-optional-trade-3089694",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.599231Z"
+      "scraped_at": "2026-12-18T02:31:13.055842Z"
     },
     {
       "title": "Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches     – 284 Posts",
@@ -189,7 +189,7 @@
       "post_date": "11/12/2026",
       "link": "https://www.freejobalert.com/articles/afcat-01-2027-notification-3077773",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.599354Z"
+      "scraped_at": "2026-12-18T02:31:13.055968Z"
     },
     {
       "title": "Scientific Officer",
@@ -200,7 +200,7 @@
       "post_date": "10/12/2026",
       "link": "https://www.freejobalert.com/articles/barc-oces-dgfs-recruitment-2027-3088340",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.599439Z"
+      "scraped_at": "2026-12-18T02:31:13.056053Z"
     },
     {
       "title": "Circle Defence Banking Advisor (CDBA), Circle Advisor (CAPF)     – 2 Posts",
@@ -211,7 +211,7 @@
       "post_date": "10/12/2026",
       "link": "https://www.freejobalert.com/articles/sbi-recruitment-2026-circle-defence-banking-advisor-and-circle-advisor-3089455",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.599530Z"
+      "scraped_at": "2026-12-18T02:31:13.056141Z"
     },
     {
       "title": "Graduate Apprentice, Technician Apprentice     – 25 Posts",
@@ -222,7 +222,7 @@
       "post_date": "10/12/2026",
       "link": "https://www.freejobalert.com/articles/drdo-chess-apprentice-recruitment-2026-apply-offline-for-25-graduate-technician-apprentice-posts-3089453",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.599629Z"
+      "scraped_at": "2026-12-18T02:31:13.056231Z"
     },
     {
       "title": "Assistant Manager (Defence Electronics)     – 3 Posts",
@@ -233,7 +233,7 @@
       "post_date": "10/12/2026",
       "link": "https://www.freejobalert.com/articles/kpesrb-assistant-manager-defence-electronics-recruitment-2026-3089403",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.599738Z"
+      "scraped_at": "2026-12-18T02:31:13.056335Z"
     },
     {
       "title": "Graduate (Degree) Apprentice, Technician (Diploma) Apprentice     – 25 Posts",
@@ -244,7 +244,7 @@
       "post_date": "10/12/2026",
       "link": "https://www.freejobalert.com/articles/chess-recruitment-2026-technician-apprentice-graduate-apprentice-3089397",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.599853Z"
+      "scraped_at": "2026-12-18T02:31:13.056450Z"
     },
     {
       "title": "Computer Operator & Programming Assistant, ITI Apprentice and More     – 67 Posts",
@@ -255,7 +255,7 @@
       "post_date": "09/12/2026",
       "link": "https://www.freejobalert.com/articles/arde-recruitment-2026-computer-operator-programming-assistant-3089083",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.599985Z"
+      "scraped_at": "2026-12-18T02:31:13.056564Z"
     },
     {
       "title": "Graduate Apprentice, Diploma Apprentice     – 38 Posts",
@@ -266,7 +266,7 @@
       "post_date": "09/12/2026",
       "link": "https://www.freejobalert.com/articles/arde-recruitment-2026-graduate-apprentice-diploma-apprentice-3089033",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.600094Z"
+      "scraped_at": "2026-12-18T02:31:13.056690Z"
     },
     {
       "title": "Vice Principal     – 1 Posts",
@@ -277,7 +277,7 @@
       "post_date": "08/12/2026",
       "link": "https://www.freejobalert.com/articles/aps-panagarh-vice-principal-recruitment-2026-3088789",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.600200Z"
+      "scraped_at": "2026-12-18T02:31:13.056791Z"
     },
     {
       "title": "Deputy General Manager     – 1 Posts",
@@ -288,7 +288,7 @@
       "post_date": "08/12/2026",
       "link": "https://www.freejobalert.com/articles/csd-deputy-general-manager-electronic-data-processing-recruitment-2027-3088644",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.600328Z"
+      "scraped_at": "2026-12-18T02:31:13.056914Z"
     },
     {
       "title": "Personal Assistant (PA) / Steno 'D'     – 1 Posts",
@@ -299,7 +299,7 @@
       "post_date": "07/12/2026",
       "link": "https://www.freejobalert.com/articles/cao-personal-assistant-pa-steno-d-recruitment-2026-3088241",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.600434Z"
+      "scraped_at": "2026-12-18T02:31:13.057017Z"
     },
     {
       "title": "Ayurveda Pharmacist, Ayurveda Doctor and More     – 3 Posts",
@@ -310,7 +310,7 @@
       "post_date": "07/12/2026",
       "link": "https://www.freejobalert.com/articles/echs-recruitment-2026-ayurveda-pharmacist-ayurveda-doctor-3088220",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.600542Z"
+      "scraped_at": "2026-12-18T02:31:13.057123Z"
     },
     {
       "title": "Assistant Commandant     – 170 Posts",
@@ -321,7 +321,7 @@
       "post_date": "07/12/2026",
       "link": "https://www.freejobalert.com/articles/indian-coast-guard-assistant-commandant-recruitment-2026-3088228",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.600641Z"
+      "scraped_at": "2026-12-18T02:31:13.057222Z"
     },
     {
       "title": "LDC, TGT and More     – 6 Posts",
@@ -332,7 +332,7 @@
       "post_date": "04/12/2026",
       "link": "https://www.freejobalert.com/articles/sainik-school-kapurthala-recruitment-2027-ldc-tgt-3087912",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.600746Z"
+      "scraped_at": "2026-12-18T02:31:13.057326Z"
     },
     {
       "title": "Deputy Commandant (Pilot) Rotary Wing (Helicopter)     – 6 Posts",
@@ -343,7 +343,7 @@
       "post_date": "04/12/2026",
       "link": "https://www.freejobalert.com/articles/bsf-deputy-commandant-pilot-rotary-wing-helicopter-recruitment-2027-3087614",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.600845Z"
+      "scraped_at": "2026-12-18T02:31:13.057423Z"
     },
     {
       "title": "Assistant Sub Inspector and Head Constable (Ministerial)     – 30 Posts",
@@ -354,7 +354,7 @@
       "post_date": "04/12/2026",
       "link": "https://www.freejobalert.com/articles/crpf-asi-steno-head-constable-recruitment-2026-3087638",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.600962Z"
+      "scraped_at": "2026-12-18T02:31:13.057520Z"
     },
     {
       "title": "Consultant (Accountant)     – 2 Posts",
@@ -365,7 +365,7 @@
       "post_date": "03/12/2026",
       "link": "https://www.freejobalert.com/articles/nisd-consultant-accountant-recruitment-2026-3087371",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.601099Z"
+      "scraped_at": "2026-12-18T02:31:13.057643Z"
     },
     {
       "title": "Clerk, Driver and More     – 3 Posts",
@@ -376,7 +376,7 @@
       "post_date": "03/12/2026",
       "link": "https://www.freejobalert.com/articles/echs-recruitment-2027-clerk-driver-3087179",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.601258Z"
+      "scraped_at": "2026-12-18T02:31:13.057749Z"
     },
     {
       "title": "National Defence Academy, Naval Academy Examination-I and More     – 394 Posts",
@@ -387,7 +387,7 @@
       "post_date": "02/12/2026",
       "link": "https://www.freejobalert.com/articles/upsc-nda-na-i-2027-notification-3086939",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.601356Z"
+      "scraped_at": "2026-12-18T02:31:13.057831Z"
     },
     {
       "title": "Combined Defence Services Examination (I), 2027     – 451 Posts",
@@ -398,7 +398,7 @@
       "post_date": "02/12/2026",
       "link": "https://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.601443Z"
+      "scraped_at": "2026-12-18T02:31:13.057911Z"
     },
     {
       "title": "Technician, Graduate Apprentice     – 42 Posts",
@@ -409,7 +409,7 @@
       "post_date": "02/12/2026",
       "link": "https://www.freejobalert.com/articles/drdo-nstl-apprentice-recruitment-2026-3086892",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.601534Z"
+      "scraped_at": "2026-12-18T02:31:13.057999Z"
     },
     {
       "title": "Junior Research Fellow     – 2 Posts",
@@ -420,7 +420,7 @@
       "post_date": "01/12/2026",
       "link": "https://www.freejobalert.com/articles/drdo-drde-junior-reasech-fellow-recruitment-2026-walkin-3086158",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.601621Z"
+      "scraped_at": "2026-12-18T02:31:13.058086Z"
     },
     {
       "title": "TGT (Computer Science)     – 1 Posts",
@@ -431,7 +431,7 @@
       "post_date": "01/12/2026",
       "link": "https://www.freejobalert.com/articles/sainik-school-chittorgarh-tgt-recruitment-2026-apply-offline-3086131",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.601727Z"
+      "scraped_at": "2026-12-18T02:31:13.058191Z"
     },
     {
       "title": "Havildar and Naib Subedar",
@@ -442,7 +442,7 @@
       "post_date": "01/12/2026",
       "link": "https://www.freejobalert.com/articles/indian-army-sports-quota-recruitment-2026-3083916",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.601814Z"
+      "scraped_at": "2026-12-18T02:31:13.058271Z"
     },
     {
       "title": "Under-Graduate Internship (PI-UG), Post-Graduate Internship (PI-PG)     – 8 Posts",
@@ -453,7 +453,7 @@
       "post_date": "30/11/2026",
       "link": "https://www.freejobalert.com/articles/inmas-recruitment-2026-under-graduate-internship-3085976",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.601952Z"
+      "scraped_at": "2026-12-18T02:31:13.058369Z"
     },
     {
       "title": "Specialist Medical Officer, Surgeon and More     – 19 Posts",
@@ -464,29 +464,7 @@
       "post_date": "30/11/2026",
       "link": "https://www.freejobalert.com/articles/crpf-recruitment-2026-walkin-for-19-specialist-medical-officer-surgeon-and-more-posts-3085954",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.602074Z"
-    },
-    {
-      "title": "Director (Technical)     – 1 Posts",
-      "organization": "MDL",
-      "qualification": "B.Tech/B.E, Diploma, MBA/PGDM",
-      "advt_no": "126/2026",
-      "last_date": "17-12-2026",
-      "post_date": "30/11/2026",
-      "link": "https://www.freejobalert.com/articles/pesb-director-technical-recruitment-2026-3085593",
-      "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.602182Z"
-    },
-    {
-      "title": "Consultant (Technical), Consultant (Admin)     – 3 Posts",
-      "organization": "DRDO CABS",
-      "qualification": "B.Tech/B.E",
-      "advt_no": "DRDO/CABS/HRD/Consultants/001/2026-27",
-      "last_date": "17-12-2026",
-      "post_date": "28/11/2026",
-      "link": "https://www.freejobalert.com/articles/drdo-cabs-recruitment-2026-consultant-technical-consultant-admin-3085347",
-      "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.602280Z"
+      "scraped_at": "2026-12-18T02:31:13.058469Z"
     },
     {
       "title": "Junior Research Fellow     – 3 Posts",
@@ -497,7 +475,7 @@
       "post_date": "28/11/2026",
       "link": "https://www.freejobalert.com/articles/deal-recruitment-2026-junior-research-fellow-jrf-3085419",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.602389Z"
+      "scraped_at": "2026-12-18T02:31:13.058570Z"
     },
     {
       "title": "Junior Research Fellow     – 18 Posts",
@@ -508,18 +486,7 @@
       "post_date": "28/11/2026",
       "link": "https://www.freejobalert.com/articles/cabs-drdo-recruitment-2027-junior-research-fellow-jrf-3085544",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.602488Z"
-    },
-    {
-      "title": "Danger Building Worker     – 70 Posts",
-      "organization": "OFBL",
-      "qualification": "ITI",
-      "advt_no": "1002/Tenure/PER(RC)/OFBL/2026",
-      "last_date": "17-12-2026",
-      "post_date": "26/11/2026",
-      "link": "https://www.freejobalert.com/articles/ofbl-danger-building-worker-dbw-recruitment-2026-3084841",
-      "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.602596Z"
+      "scraped_at": "2026-12-18T02:31:13.058690Z"
     },
     {
       "title": "Assistant Commandant (Rajbhasha)     – 1 Posts",
@@ -530,7 +497,7 @@
       "post_date": "24/11/2026",
       "link": "https://www.freejobalert.com/articles/bsf-assistant-commandant-recruitment-2027-apply-offline-3084036",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.602703Z"
+      "scraped_at": "2026-12-18T02:31:13.058791Z"
     },
     {
       "title": "Planning Officer (Land Systems)     – 1 Posts",
@@ -541,7 +508,7 @@
       "post_date": "20/11/2026",
       "link": "https://www.freejobalert.com/articles/ddp-planning-officer-land-systems-recruitment-2027-3083263",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.602828Z"
+      "scraped_at": "2026-12-18T02:31:13.058893Z"
     },
     {
       "title": "Principal     – 1 Posts",
@@ -552,7 +519,7 @@
       "post_date": "20/11/2026",
       "link": "https://www.freejobalert.com/articles/mod-principal-recruitment-2027-3083178",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.602961Z"
+      "scraped_at": "2026-12-18T02:31:13.058988Z"
     },
     {
       "title": "Home Guard Volunteer, Marine Home Guard     – 176 Posts",
@@ -563,7 +530,7 @@
       "post_date": "19/11/2026",
       "link": "https://www.freejobalert.com/articles/hg-cd-recruitment-2026-home-guard-and-marine-home-guard-3082316",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.603106Z"
+      "scraped_at": "2026-12-18T02:31:13.059099Z"
     },
     {
       "title": "Beat Forester / Forest Guard     – 355 Posts",
@@ -574,7 +541,7 @@
       "post_date": "19/11/2026",
       "link": "https://www.freejobalert.com/articles/karnataka-forest-department-beat-forester-forest-guard-recruitment-2026-3082509",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.603217Z"
+      "scraped_at": "2026-12-18T02:31:13.059207Z"
     },
     {
       "title": "Assistant Director     – 1 Posts",
@@ -585,7 +552,7 @@
       "post_date": "16/11/2026",
       "link": "https://www.freejobalert.com/articles/icg-assistant-director-official-language-recruitment-2027-3081417",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.603322Z"
+      "scraped_at": "2026-12-18T02:31:13.059304Z"
     },
     {
       "title": "Foreign Language Examiner     – 1 Posts",
@@ -596,7 +563,7 @@
       "post_date": "11/11/2026",
       "link": "https://www.freejobalert.com/articles/ministry-of-defence-foreign-language-examiner-recruitment-2027-apply-offline-3080331",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.603433Z"
+      "scraped_at": "2026-12-18T02:31:13.059430Z"
     },
     {
       "title": "DEO, ASI, Head Constable     – 111 Posts",
@@ -607,7 +574,40 @@
       "post_date": "24/10/2026",
       "link": "https://www.freejobalert.com/articles/nia-recruitment-2026-apply-offline-for-111-deo-asi-head-constable-posts-3075579",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.603537Z"
+      "scraped_at": "2026-12-18T02:31:13.059530Z"
+    },
+    {
+      "title": "Assistant Security Officer Gr.-II, Security Inspector     – 7 Posts",
+      "organization": "IIT Kharagpur",
+      "qualification": "12TH, Graduate",
+      "advt_no": "R/17/2026",
+      "last_date": "16-01-2027",
+      "post_date": "17/12/2026",
+      "link": "https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-assistant-security-officer-3091595",
+      "type": "State",
+      "scraped_at": "2026-12-18T02:31:13.059796Z"
+    },
+    {
+      "title": "Police Sub Inspector, Police Assistant Sub Inspector and More     – 151 Posts",
+      "organization": "UPPRPB",
+      "qualification": "Graduate, B.Com, Diploma, PG Diploma",
+      "advt_no": "पीआरपीबी-बी(लि0सं0)-01/2026",
+      "last_date": "17-01-2027",
+      "post_date": "17/12/2026",
+      "link": "https://www.freejobalert.com/articles/upprpb-recruitment-2026-police-sub-inspector-3091516",
+      "type": "State",
+      "scraped_at": "2026-12-18T02:31:13.059911Z"
+    },
+    {
+      "title": "Deputy Superintendent of Police in CBI     – 14 Posts",
+      "organization": "UPSC",
+      "qualification": "Other",
+      "advt_no": "F. No. 15/01/2026-E.I(B)",
+      "last_date": "05-01-2027",
+      "post_date": "17/12/2026",
+      "link": "https://www.freejobalert.com/articles/upsc-deputy-superintendent-of-police-in-cbi-recruitment-2026-3091335",
+      "type": "Central",
+      "scraped_at": "2026-12-18T02:31:13.059991Z"
     },
     {
       "title": "Sericulture Inspector, Marketing Overseer     – 38 Posts",
@@ -618,7 +618,7 @@
       "post_date": "16/12/2026",
       "link": "https://www.freejobalert.com/articles/kea-recruitment-2026-sericulture-inspector-marketing-overseer-3082196",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.603770Z"
+      "scraped_at": "2026-12-18T02:31:13.060096Z"
     },
     {
       "title": "Constable, Fireman and More     – 1684 Posts",
@@ -629,7 +629,7 @@
       "post_date": "16/12/2026",
       "link": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-uttarakhand-constable-civil-police-3082036",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.603854Z"
+      "scraped_at": "2026-12-18T02:31:13.060175Z"
     },
     {
       "title": "Subedar / Sub Inspector Cadre / Platoon Commander     – 341 Posts",
@@ -640,7 +640,7 @@
       "post_date": "16/12/2026",
       "link": "https://www.freejobalert.com/articles/cgpsc-subedar-sub-inspector-cadre-platoon-commander-recruitment-2026-3091131",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.603983Z"
+      "scraped_at": "2026-12-18T02:31:13.060282Z"
     },
     {
       "title": "Assistant Director (Law)     – 1 Posts",
@@ -651,7 +651,7 @@
       "post_date": "15/12/2026",
       "link": "https://www.freejobalert.com/articles/svp-npa-assistant-director-recruitment-2026-apply-offline-3090585",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604089Z"
+      "scraped_at": "2026-12-18T02:31:13.060386Z"
     },
     {
       "title": "Constable     – 1 Posts",
@@ -662,7 +662,7 @@
       "post_date": "10/12/2026",
       "link": "https://www.freejobalert.com/articles/kolkata-police-constable-recruitment-2026-3089392",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604187Z"
+      "scraped_at": "2026-12-18T02:31:13.060483Z"
     },
     {
       "title": "Constable     – 2954 Posts",
@@ -673,7 +673,7 @@
       "post_date": "10/12/2026",
       "link": "https://www.freejobalert.com/articles/up-police-constable-recruitment-2026-3089359",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604290Z"
+      "scraped_at": "2026-12-18T02:31:13.060582Z"
     },
     {
       "title": "Deputy Superintendent of Police (Wireless)     – 1 Posts",
@@ -684,7 +684,7 @@
       "post_date": "09/12/2026",
       "link": "https://www.freejobalert.com/articles/hppsc-deputy-superintendent-of-police-wireless-recruitment-2026-3089085",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604402Z"
+      "scraped_at": "2026-12-18T02:31:13.060704Z"
     },
     {
       "title": "ITI Trade Apprentices     – 285 Posts",
@@ -695,7 +695,7 @@
       "post_date": "09/12/2026",
       "link": "https://www.freejobalert.com/articles/a-n-police-iti-trade-apprentices-recruitment-2026-3088881",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604503Z"
+      "scraped_at": "2026-12-18T02:31:13.060803Z"
     },
     {
       "title": "Legal Advisor, Legal Officer (Group B)     – 3 Posts",
@@ -706,7 +706,7 @@
       "post_date": "08/12/2026",
       "link": "https://www.freejobalert.com/articles/maharashtra-cid-recruitment-2027-legal-advisor-legal-officer-group-b-3088769",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604610Z"
+      "scraped_at": "2026-12-18T02:31:13.060910Z"
     },
     {
       "title": "Stenographer, Staff Nurse and More     – 98 Posts",
@@ -717,7 +717,7 @@
       "post_date": "08/12/2026",
       "link": "https://www.freejobalert.com/articles/bprd-recruitment-2026-apply-offline-for-98-stenographer-staff-nurse-and-more-posts-3088550",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604711Z"
+      "scraped_at": "2026-12-18T02:31:13.061011Z"
     },
     {
       "title": "Sub Inspector     – 1668 Posts",
@@ -728,7 +728,7 @@
       "post_date": "04/12/2026",
       "link": "https://www.freejobalert.com/articles/up-police-si-recruitment-2026-3087587",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604808Z"
+      "scraped_at": "2026-12-18T02:31:13.061108Z"
     },
     {
       "title": "Despatch Rider     – 1 Posts",
@@ -739,7 +739,7 @@
       "post_date": "01/12/2026",
       "link": "https://www.freejobalert.com/articles/directorate-of-prisons-correctional-services-mizoram-recruitment-2027-3086257",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.604953Z"
+      "scraped_at": "2026-12-18T02:31:13.061219Z"
     },
     {
       "title": "Inspector     – 3 Posts",
@@ -750,7 +750,7 @@
       "post_date": "27/11/2026",
       "link": "https://www.freejobalert.com/articles/safema-inspector-recruitment-2027-3085097",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.605064Z"
+      "scraped_at": "2026-12-18T02:31:13.061311Z"
     },
     {
       "title": "Police Reform Coordinator     – 1 Posts",
@@ -761,7 +761,7 @@
       "post_date": "26/11/2026",
       "link": "https://www.freejobalert.com/articles/mha-police-reform-coordinator-recruitment-2027-apply-online-3084675",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.605171Z"
+      "scraped_at": "2026-12-18T02:31:13.061409Z"
     },
     {
       "title": "Sub Inspector, Platoon Commander & Fire Officer     – 200 Posts",
@@ -772,7 +772,7 @@
       "post_date": "26/11/2026",
       "link": "https://www.freejobalert.com/articles/uksssc-sub-inspector-recruitment-2026-3084641",
       "type": "Central",
-      "scraped_at": "2026-12-17T03:21:57.605255Z"
+      "scraped_at": "2026-12-18T02:31:13.061491Z"
     },
     {
       "title": "Safety Inspector (Asstt. Manager (Safety))     – 1 Posts",
@@ -783,7 +783,7 @@
       "post_date": "23/11/2026",
       "link": "https://www.freejobalert.com/articles/jnpa-safety-inspector-asstt-manager-safety-recruitment-2026-3083793",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.605360Z"
+      "scraped_at": "2026-12-18T02:31:13.061612Z"
     },
     {
       "title": "Sr.Inspector (Technical)     – 1 Posts",
@@ -794,7 +794,7 @@
       "post_date": "17/11/2026",
       "link": "https://www.freejobalert.com/articles/crs-sr-inspector-technical-recruitment-2026-3081772",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.605458Z"
+      "scraped_at": "2026-12-18T02:31:13.061716Z"
     },
     {
       "title": "Sr. Inspector (Technical)     – 1 Posts",
@@ -805,7 +805,7 @@
       "post_date": "03/11/2026",
       "link": "https://www.freejobalert.com/articles/crs-sr-inspector-technical-recruitment-2027-3078126",
       "type": "State",
-      "scraped_at": "2026-12-17T03:21:57.605556Z"
+      "scraped_at": "2026-12-18T02:31:13.061815Z"
     }
   ]
 }
